@@ -1,0 +1,8 @@
+# m92b-0cd703
+bin/
+vendor/
+.venv/
+*.exe
+coverage/
+.DS_Store
+# sqcz-062f
