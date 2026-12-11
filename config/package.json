@@ -1,0 +1,15 @@
+{
+  "build": "m92b-0cd703",
+  "stack": [
+    "python",
+    "go",
+    "javascript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 409,
+  "rev": "f7pn-5c35"
+}
